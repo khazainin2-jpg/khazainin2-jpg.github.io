@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KHAZAIN — Asli Shuruat Abhi Baaki Hai</title>
+  <meta name="description" content="Khazain India's customer-curated mystery store. Submit your chocolates, dry fruits, perfumes and accessories wishlist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--gold:#d4af37;--gold2:#f3e2b3;--dark:#09090b;--card:#18181f}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:"Plus Jakarta Sans",sans-serif;background:var(--dark);color:#f4f4f5}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 0,rgba(212,175,55,.16),transparent 42%)}
+    a{text-decoration:none;color:inherit}
+    .wrap{max-width:1120px;margin:auto;padding:0 22px}
+    header{position:sticky;top:0;z:20;background:rgba(9,9,11,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px}.mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#f3e2b3,#d4af37,#8f6500);color:#09090b;font-family:Cinzel,serif;font-weight:700;font-size:21px}
+    .brand-name{font-family:Cinzel,serif;font-weight:700;letter-spacing:.18em}.brand-url{font-size:10px;color:#e6c673;letter-spacing:.14em}
+    .cta{padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,#f3e2b3,#d4af37,#b8860b);color:#09090b;font-weight:700;font-size:13px}
+    .hero{min-height:620px;text-align:center;display:flex;align-items:center;padding:70px 0 50px}
+    .badge{display:inline-flex;gap:9px;align-items:center;border:1px solid rgba(212,175,55,.3);background:rgba(212,175,55,.1);color:#e6c673;border-radius:999px;padding:9px 14px;font-size:13px;font-weight:600}
+    .dot{width:8px;height:8px;border-radius:50%;background:#d4af37;box-shadow:0 0 12px #d4af37}
+    h1{font-family:Cinzel,serif;max-width:900px;margin:24px auto 18px;font-size:clamp(38px,7vw,68px);line-height:1.12}
+    .gold{background:linear-gradient(135deg,#fbf5e6,#e6c673,#d4af37,#9e7314);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:720px;margin:0 auto 28px;color:#d4d4d8;font-size:17px;line-height:1.75}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:15px 22px;font-weight:700;font-size:14px;cursor:pointer}
+    .primary{background:linear-gradient(135deg,#f3e2b3,#d4af37,#b8860b);color:#09090b}.insta{background:linear-gradient(135deg,#7638ea,#db2777,#f59e0b);color:white}
+    .progress{max-width:650px;margin:34px auto 0;padding:18px;border:1px solid rgba(212,175,55,.25);border-radius:18px;background:rgba(24,24,31,.82);text-align:left}
+    .progress-top{display:flex;justify-content:space-between;font-size:12px;color:#e6c673;margin-bottom:10px}
+    .bar{height:9px;border-radius:99px;background:#27272a;overflow:hidden}.bar div{height:100%;width:38%;border-radius:99px;background:linear-gradient(90deg,#8f6500,#d4af37,#f3e2b3)}
+    section{padding:70px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.eyebrow{color:#d4af37;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    h2{font-family:Cinzel,serif;font-size:clamp(28px,4vw,42px);margin:10px 0}.muted{color:#a1a1aa}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{border:1px solid rgba(212,175,55,.25);background:rgba(24,24,31,.76);border-radius:22px;padding:24px}.card h3{font-family:Cinzel,serif;font-size:21px;margin:8px 0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .chip{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:#e4e4e7;border-radius:12px;padding:9px 11px;font-size:12px;cursor:pointer}.chip.active{border-color:#d4af37;background:rgba(212,175,55,.16);color:#f3e2b3}
+    .form-card{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;border:1px solid rgba(212,175,55,.28);border-radius:26px;padding:32px;background:rgba(24,24,31,.8)}
+    label{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#d4d4d8;margin-bottom:8px}
+    input,textarea{width:100%;border:1px solid rgba(255,255,255,.14);background:#09090b;color:white;border-radius:13px;padding:13px;font:inherit;margin-bottom:16px}textarea{resize:vertical}
+    .pass{border:1px solid rgba(212,175,55,.42);border-radius:22px;padding:22px;background:linear-gradient(135deg,#1c1c21,#09090b);align-self:start}
+    .pass-label{color:#d4af37;font-size:10px;letter-spacing:.18em}.pass-id{float:right;font-size:11px;color:#f3e2b3}.pass p{color:#d4d4d8;font-size:13px}.pass h3{font-family:Cinzel,serif}
+    .social{text-align:center;margin-top:18px;border:1px solid rgba(212,175,55,.28);border-radius:22px;padding:38px;background:linear-gradient(135deg,rgba(118,56,234,.12),rgba(24,24,31,.8),rgba(219,39,119,.12))}
+    .wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.wish{border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px;background:rgba(24,24,31,.75)}.wish-category{color:#e6c673;font-size:11px}.wish p{font-size:13px;line-height:1.65}.wish small{color:#a1a1aa}
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:32px 0;text-align:center;color:#71717a;font-size:12px}
+    .toast{position:fixed;right:18px;bottom:18px;z:30;padding:14px 16px;border-radius:14px;border:1px solid rgba(212,175,55,.5);background:#18181f;box-shadow:0 12px 30px rgba(0,0,0,.4);font-size:13px;transform:translateY(20px);opacity:0;transition:.25s}.toast.show{transform:none;opacity:1}
+    @media(max-width:760px){nav{height:68px}.brand-url{display:none}.cta{padding:10px 12px}.hero{min-height:auto;padding-top:55px}.grid,.form-card,.wishes{grid-template-columns:1fr}.form-card{padding:22px}.actions .btn{width:100%}.wishes{grid-template-columns:1fr}.progress-top{gap:10px}}
+  </style>
+</head>
+<body>
+  <header><nav class="wrap">
+    <a class="brand" href="#"><span class="mark">K</span><span><span class="brand-name">KHAZAIN</span><span class="brand-url" style="display:block">khazain.in</span></span></a>
+    <a class="cta" href="#wish">Apni Pasand Bhejein</a>
+  </nav></header>
+
+  <main>
+    <section class="hero"><div class="wrap">
+      <span class="badge"><i class="dot"></i> India's First Customer-Curated Mystery Store</span>
+      <h1>Asli Shuruat Abhi Baaki Hai —<br><span class="gold">Khazain Mein Wahi Aayega Jo Aap Chahoge.</span></h1>
+      <p class="lead">Abhi na koi product hai, na koi dikhawa — bas ek bada sawaal aur ek suspense jiska jawab aapke haath mein hai. Chocolates, Dry Fruits, Perfumes aur Accessories mein kya hona chahiye? Faisla aapka hai.</p>
+      <div class="actions">
+        <a class="btn primary" href="#wish">Apni Pasand Likhkar Bhejein</a>
+        <a class="btn insta" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram Pe Follow Karlo</a>
+      </div>
+      <div class="progress"><div class="progress-top"><b>Phase 1: Public Curation Live</b><b id="votes">189+ Wishes Collected</b></div><div class="bar"><div id="bar"></div></div></div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="section-head"><span class="eyebrow">Aapka Sawaal, Hamara Khazana</span><h2>Khazain Ke Andar Kya Hona Chahiye?</h2><p class="muted">Apni pasandida cheez par tap karke vote karein. Sabse zyada votes wali cheezein pehle stock hongi!</p></div>
+      <div class="grid">
+        <article class="card"><span class="eyebrow">01 / Chocolates</span><h3>Kaunsi Chocolates Aayengi?</h3><p class="muted">Imported bars, viral Dubai Kunafa, dark chocolates ya luxury gift hampers?</p><div class="chips"><button class="chip" data-name="Dubai Pistachio Kunafa Chocolate">Dubai Kunafa Chocolate <b>42</b></button><button class="chip" data-name="Imported Dark Chocolate">Imported Dark Chocolate <b>29</b></button><button class="chip" data-name="Luxury Gift Hampers">Luxury Gift Hampers <b>24</b></button></div></article>
+        <article class="card"><span class="eyebrow">02 / Dry Fruits</span><h3>Kaunse Dry Fruits Honge?</h3><p class="muted">Kashmiri mamra badam, Medjool dates, Iranian pista ya roasted nuts?</p><div class="chips"><button class="chip" data-name="Stuffed Medjool Dates">Stuffed Medjool Dates <b>37</b></button><button class="chip" data-name="Kashmiri Mamra Almonds">Kashmiri Mamra &amp; Saffron <b>31</b></button><button class="chip" data-name="Peri-Peri Roasted Nuts">Roasted Nuts <b>19</b></button></div></article>
+        <article class="card"><span class="eyebrow">03 / Perfumes</span><h3>Kaunse Perfumes Ki Khushboo Hogi?</h3><p class="muted">Royal Arabic Oud, luxury attars ya long-lasting designer-inspired scents?</p><div class="chips"><button class="chip" data-name="Royal Arabic Oud">Royal Arabic Oud <b>48</b></button><button class="chip" data-name="Luxury Attars">Luxury Attars <b>34</b></button><button class="chip" data-name="Long-Lasting EDP">Long-Lasting EDP <b>26</b></button></div></article>
+        <article class="card"><span class="eyebrow">04 / Accessories &amp; More</span><h3>Kaunsi Accessories Aur Khaas Cheezein?</h3><p class="muted">Watches, leather wallets, sunglasses, gift combos ya kuch bilkul naya?</p><div class="chips"><button class="chip" data-name="Watches and Bracelets">Watches &amp; Bracelets <b>39</b></button><button class="chip" data-name="Wallets and Sunglasses">Wallets &amp; Sunglasses <b>27</b></button><button class="chip" data-name="Curated Gift Boxes">Curated Gift Boxes <b>33</b></button></div></article>
+      </div>
+    </div></section>
+
+    <section id="wish"><div class="wrap">
+      <div class="form-card">
+        <form id="wishlist">
+          <span class="eyebrow">Direct Apni Demand Bhejein</span><h2>Apni Pasad Likhkar Khazain Ko Shape Dein</h2>
+          <p class="muted">Launch se pehle apni pasand bhejein aur VIP Founding Member Pass paayein.</p>
+          <label for="wishText">Aap Khazain Mein Kya Dekhna Chahte Hain?</label><textarea id="wishText" rows="3" required placeholder="Jaise: Dubai Kunafa chocolate, Kashmiri Oud attar..."></textarea>
+          <label for="name">Aapka Naam</label><input id="name" required placeholder="Aapka naam">
+          <label for="city">Shehar / City</label><input id="city" required placeholder="Mumbai, Delhi, Lucknow...">
+          <label for="contact">Instagram Username ya WhatsApp</label><input id="contact" placeholder="@username ya +91 98XXXXXXXX">
+          <button class="btn primary" type="submit" style="width:100%">Apni Pasand Lock Karein &amp; VIP Pass Payein</button>
+        </form>
+        <aside class="pass"><span class="pass-label">VIP FOUNDING PASS</span><span class="pass-id" id="passId">#KHZ-0190</span><h3>KHAZAIN.IN</h3><p><small style="color:#71717a">CURATOR NAME</small><br><strong id="passName">Future Founding Member</strong></p><p><small style="color:#71717a">REQUESTED TREASURE</small><br><span id="passWish">Submit your wish to unlock your pass.</span></p><p><span id="passCity">INDIA</span></p></aside>
+      </div>
+      <div class="social"><span class="eyebrow">Live Journey On Instagram</span><h2>Instagram Pe Follow Karlo</h2><p class="muted">Dukaan ki taiyari se lekar aapki pasand ke products aane tak — har update sabse pehle Instagram par.</p><a class="btn insta" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Follow Khazain</a></div>
+    </div></section>
+
+    <section><div class="wrap"><div class="section-head"><span class="eyebrow">Live Public Pulse</span><h2>Log Khazain Mein Kya Maang Rahe Hain?</h2></div><div class="wishes" id="wishes">
+      <article class="wish"><span class="wish-category">Chocolates</span><p>"Original Dubai Pistachio Kunafa chocolate aur dark truffle gift boxes zaroor rakhna!"</p><small>Zoya • Mumbai</small></article>
+      <article class="wish"><span class="wish-category">Perfumes</span><p>"Long-lasting Oud aur woody non-alcoholic attars jo poora din tikke."</p><small>Rohan • Delhi</small></article>
+      <article class="wish"><span class="wish-category">Dry Fruits</span><p>"Almond &amp; saffron stuffed Medjool dates aur Kashmiri mamra badam."</p><small>Ayesha • Lucknow</small></article>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap">© 2026 Khazain (khazain.in). All Rights Reserved.</div></footer>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let votes=Number(localStorage.getItem("khazain_votes")||189);
+    function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),2600)}
+    function updateProgress(){document.getElementById("votes").textContent=votes+"+ Wishes Collected";document.getElementById("bar").style.width=Math.min(100,Math.round(votes/500*100))+"%"}
+    document.querySelectorAll(".chip").forEach(chip=>chip.addEventListener("click",()=>{if(chip.classList.contains("active"))return toast("Aap is choice ko vote de chuke hain.");chip.classList.add("active");votes++;localStorage.setItem("khazain_votes",votes);updateProgress();const text=document.getElementById("wishText");text.value=text.value?text.value+", "+chip.dataset.name:chip.dataset.name;toast("Vote recorded! ✨")}));
+    document.getElementById("wishlist").addEventListener("submit",e=>{e.preventDefault();const wish=document.getElementById("wishText").value.trim(),name=document.getElementById("name").value.trim(),city=document.getElementById("city").value.trim();if(!wish||!name||!city)return toast("Kripya naam, shehar aur pasand bharein.");votes++;localStorage.setItem("khazain_votes",votes);const id="#KHZ-"+String(votes).padStart(4,"0");document.getElementById("passId").textContent=id;document.getElementById("passName").textContent=name;document.getElementById("passWish").textContent=wish;document.getElementById("passCity").textContent=city.toUpperCase();updateProgress();const item=document.createElement("article");item.className="wish";item.innerHTML="<span class='wish-category'>Khazain Wish</span><p>\""+wish.replace(/[<>&"]/g,"")+"\"</p><small>"+name.replace(/[<>&"]/g,"")+" • "+city.replace(/[<>&"]/g,"")+"</small>";document.getElementById("wishes").prepend(item);toast("Mubarak ho "+name+"! VIP Pass "+id+" taiyar hai.")});
+    updateProgress();
+  </script>
+</body>
+</html>
